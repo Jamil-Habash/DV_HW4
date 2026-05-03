@@ -1,0 +1,43 @@
+Command Line: /usr/synopsys/verdi/T-2022.06-SP2/platform/LINUXAMD64/bin/Novas -ssf waves.fsdb
+uname(Linux synopsys.stbzu.edu 3.10.0-1160.83.1.el7.x86_64 #1 SMP Mon Dec 19 10:44:06 UTC 2022 x86_64)
+type= DS_SIGNAL element= 6 field= 2
+VERILOG top
+VERILOG mif
+VERILOG DUT
+VERILOG clk
+-----
+second field= signal
+VERILOG top
+VERILOG mif
+VERILOG DUT
+VERILOG write
+-----
+second field= signal
+VERILOG top
+VERILOG mif
+VERILOG DUT
+VERILOG read
+-----
+second field= signal
+VERILOG top
+VERILOG mif
+VERILOG DUT
+VERILOG data_in[7:0]
+-----
+second field= signal
+VERILOG top
+VERILOG mif
+VERILOG DUT
+VERILOG address[15:0]
+-----
+second field= signal
+VERILOG top
+VERILOG mif
+VERILOG DUT
+VERILOG data_out[8:0]
+-----
+second field= signal
+type= DS_STRING
+clk write read data_in[7:0] address[15:0] data_out[8:0]
+Disabled AskUser2 Message (Response 0): Close all windows and exit verdi?
+au time 740.914305 11.984895 8.739935 delta 306110464 306110464 total 854777856 854777856
